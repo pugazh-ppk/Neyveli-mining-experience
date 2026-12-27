@@ -21,6 +21,8 @@ npm run dev
 
 3. Open http://localhost:5173. The API runs at http://localhost:4000/api/health.
 
+4.Live link:https://neyveli-mining-experience.onrender.com
+
 Press `Ctrl+C` in the terminal to stop both.
 
 If PowerShell says that running scripts is disabled, run this once, then try again:
