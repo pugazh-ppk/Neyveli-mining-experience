@@ -1,0 +1,53 @@
+{
+  "region": { "name": "Neyveli", "district": "Cuddalore", "state": "Tamil Nadu", "country": "India" },
+  "company": {
+    "name": "NLC India Limited",
+    "formerName": "Neyveli Lignite Corporation",
+    "about": "NLC India Limited is a government-owned company that mines lignite at Neyveli and burns most of it in power stations beside the pits. German open-cast technology, with bucket-wheel excavators, conveyors and spreaders, was used in India for the first time at Mine I.",
+    "timeline": [
+      { "year": "1935", "text": "Black particles in well water lead T. M. Jambulingam Mudaliar to the lignite. Some accounts give 1934.", "source": "wiki-nlc" },
+      { "year": "1956", "text": "Neyveli Lignite Corporation is established on 14 November.", "source": "nlc-2007" },
+      { "year": "1957", "text": "Mining work begins at Mine I on 20 May.", "source": "nlc-2007" },
+      { "year": "1961", "text": "The lignite seam is exposed for the first time, in August.", "source": "inkl" },
+      { "year": "2016", "text": "The company is renamed NLC India Limited.", "source": "wiki-nlc" }
+    ]
+  },
+  "geology": {
+    "overburden": { "min": 45, "max": 110, "unit": "m", "text": "Sandstone, clay and sand above the seam at Mines I and II." },
+    "seam": { "min": 8, "max": 26, "unit": "m", "text": "Lignite thickness at Mine I. Mine IA has 6 to 24 m, and Mine II 8 to 22 m." },
+    "aquifer": { "text": "A confined sand aquifer lies directly under the seam. Its pressure can lift the pit floor, so wells pump it down before digging." },
+    "source": "nlc-2007"
+  },
+  "mines": [
+    {
+      "id": "mine-1", "name": "Mine I", "lat": 11.571182, "lon": 79.503738,
+      "capacityMtpa": 8.0, "capacityNote": "Reduced from 10.5 after the first thermal power station closed.",
+      "areaKm2": 24.69, "overburdenMm3": 57.75, "seam": "8 to 26 m",
+      "feeds": "Neyveli New Thermal Power Station and Thermal Power Station I Expansion",
+      "summary": "The original pit. Mining work began here in 1957, and it brought bucket-wheel excavators to India.",
+      "sources": ["cag-2025", "nlc-2007", "coal-2010", "gem-1"]
+    },
+    {
+      "id": "mine-1a", "name": "Mine IA", "lat": 11.57352, "lon": 79.51781,
+      "capacityMtpa": 7.0, "capacityNote": "NLC's February 2025 presentation says 7.0. The 2025 government audit describes 4.0.",
+      "areaKm2": 8.36, "overburdenMm3": 21, "seam": "6 to 24 m",
+      "feeds": "Thermal Power Station I Expansion and Neyveli New Thermal Power Station",
+      "summary": "The smallest of the three pits, in the northern part of the field beside the township.",
+      "sources": ["nlc-2025", "cag-2025", "nlc-2007", "psuconnect-1a", "gem-1a"]
+    },
+    {
+      "id": "mine-2", "name": "Mine II", "lat": 11.520268, "lon": 79.475537,
+      "capacityMtpa": 13.0, "capacityNote": "Reduced from 15.0 from 2019-20.",
+      "areaKm2": 27, "overburdenMm3": 73.5, "seam": "8 to 22 m",
+      "feeds": "Thermal Power Station II and its expansion",
+      "summary": "The largest pit by capacity. Its fleet includes 1,400-litre bridge-type bucket-wheel excavators.",
+      "sources": ["cag-2025", "nlc-2007", "coal-2010", "gem-2"]
+    }
+  ],
+  "powerStations": [
+    { "id": "nntps", "name": "Neyveli New Thermal Power Station", "short": "New TPS", "capacityMw": 1000, "units": "2 × 500 MW", "lat": 11.547055, "lon": 79.44289, "sources": ["gem-nntps"] },
+    { "id": "tps-2", "name": "Thermal Power Station II", "short": "TPS II", "capacityMw": 1470, "units": "7 × 210 MW", "lat": 11.5575892, "lon": 79.4415697, "sources": ["gem-tps2"] },
+    { "id": "tps-2e", "name": "Thermal Power Station II Expansion", "short": "TPS II Exp.", "capacityMw": 500, "units": "2 × 250 MW, fluidised-bed boilers", "lat": 11.553404, "lon": 79.440762, "sources": ["gem-tps2"] },
+    { "id": "tps-1e", "name": "Thermal Power Station I Expansion", "short": "TPS I Exp.", "capacityMw": 420, "units": "2 × 210 MW", "lat": null, "lon": null, "sources": ["wiki-tps"] }
+  ]
+}

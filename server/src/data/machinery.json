@@ -1,0 +1,79 @@
+[
+  {
+    "id": "bucket-wheel-excavator", "model": "bwe", "zone": "overburden", "name": "Bucket-wheel excavator",
+    "role": "Cuts earth and lignite without stopping",
+    "purpose": "A wheel of buckets turns against the face and slices it away in layers. Material falls from the buckets onto a belt inside the boom, so digging and loading happen at the same time.",
+    "process": "Works on every bench. The upper machines strip overburden, and the lowest one digs the lignite seam.",
+    "components": [
+      { "name": "Bucket wheel", "text": "Rotates at the end of the boom. Machines here are named by bucket size: 700 and 1,400 litres." },
+      { "name": "Wheel boom", "text": "Swings and lifts so the wheel can reach the whole face." },
+      { "name": "Slewing deck", "text": "Lets the upper machine turn on its base." },
+      { "name": "Counterweight", "text": "Balances the weight of the wheel and boom." },
+      { "name": "Crawlers", "text": "Wide tracks spread the load over soft ground." },
+      { "name": "Discharge boom", "text": "Hands material to the bench conveyor." }
+    ],
+    "facts": [
+      { "label": "Bucket sizes", "value": "700 and 1,400 L", "source": "nlc-2007" },
+      { "label": "Wheel drive, 1,400 L machine", "value": "2 × 750 kW", "source": "oneindia-2008" }
+    ]
+  },
+  {
+    "id": "conveyor-system", "model": "conveyor", "zone": "transport", "name": "Conveyor belt system",
+    "role": "Moves everything out of the pit",
+    "purpose": "Belts carry overburden to the dump and lignite to the stockyard. They run on electricity and never have to drive back empty, which suits steady digging machines.",
+    "process": "Links every other step. Each bench has its own belt, which can be shifted sideways as the face moves forward.",
+    "components": [
+      { "name": "Drive head", "text": "Electric motors turn the head pulley and pull the belt." },
+      { "name": "Idlers", "text": "Sets of rollers support the belt and fold it into a trough." },
+      { "name": "Hopper car", "text": "Runs on rails and guides material from the excavator onto the belt." },
+      { "name": "Tripper", "text": "Lifts material off the belt and passes it to a spreader." }
+    ],
+    "facts": [
+      { "label": "Belt widths planned in 1986", "value": "2,000 and 2,400 mm", "source": "parl-1986" }
+    ]
+  },
+  {
+    "id": "mining-truck", "model": "truck", "zone": "haul", "name": "Mining truck",
+    "role": "Goes where belts cannot",
+    "purpose": "Off-road dump trucks handle short, changing jobs: hard bands the wheel cannot cut, clay for haul roads, and clean-up along the bench.",
+    "process": "Supports the main system. At Neyveli the belts do the bulk of the hauling.",
+    "components": [
+      { "name": "Dump body", "text": "A steel tray that tips backwards on two hydraulic rams." },
+      { "name": "Wheels", "text": "Large off-road tyres, doubled at the rear axle to carry the load." },
+      { "name": "Cab guard", "text": "The front lip of the tray shields the driver from falling rock." },
+      { "name": "Retarder", "text": "Holds speed on long downhill ramps without wearing out the brakes." }
+    ],
+    "facts": []
+  },
+  {
+    "id": "overburden-spreader", "model": "spreader", "zone": "reclaim", "name": "Overburden removal machinery",
+    "role": "Puts the earth back",
+    "purpose": "Removing overburden needs two machines working together. A bucket-wheel excavator digs it, and a spreader at the far end of the belt lays it into the part of the pit that is already mined out.",
+    "process": "Follows behind the lignite face. The dump it builds becomes the base for reclaimed land.",
+    "components": [
+      { "name": "Receiving boom", "text": "Takes material from the tripper on the dump conveyor." },
+      { "name": "Discharge boom", "text": "A long belt that throws material clear of the machine." },
+      { "name": "Mast and stays", "text": "Hold the long boom steady at any angle." },
+      { "name": "Crawlers", "text": "Let the spreader walk along the dump as it fills." }
+    ],
+    "facts": [
+      { "label": "Spreader sizes in the 2007 fleet", "value": "6,000 to 20,000 t/h", "source": "nlc-2007" }
+    ]
+  },
+  {
+    "id": "stacker-reclaimer", "model": "stacker", "zone": "stockyard", "name": "Stacker and reclaimer",
+    "role": "Buffers the mine against the power station",
+    "purpose": "The stacker builds long piles of lignite in the yard. The reclaimer digs them back out with a small bucket wheel when the boilers need fuel.",
+    "process": "Sits between the pit and the power station, so either one can pause without stopping the other.",
+    "components": [
+      { "name": "Rail bogies", "text": "Carry the machine up and down the length of the yard." },
+      { "name": "Boom belt", "text": "Runs one way to stack and the other way to reclaim." },
+      { "name": "Reclaiming wheel", "text": "Scoops lignite back onto the boom belt." },
+      { "name": "Tripper", "text": "Raises lignite from the yard belt up to the boom." }
+    ],
+    "facts": [
+      { "label": "Stacker size", "value": "6,000 t/h", "source": "conveyor-table" },
+      { "label": "Reclaimer size", "value": "2,800 t/h", "source": "conveyor-table" }
+    ]
+  }
+]

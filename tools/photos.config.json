@@ -1,0 +1,110 @@
+[
+  {
+    "title": "File:Neyveli mines.jpg",
+    "file": "neyveli-mines.webp",
+    "name": "Lignite field from the viewing point",
+    "alt": "A wide open-cast mine with a dark lignite floor and pale terraced walls, seen over a green railing",
+    "subjects": [
+      "mine"
+    ],
+    "wide": true,
+    "position": "50% 25%"
+  },
+  {
+    "title": "File:Mine II, Neyveli NLCIL.jpg",
+    "file": "mine-2.webp",
+    "name": "Bucket-wheel excavator at Mine II",
+    "alt": "A dark green bucket-wheel excavator beside a hopper car and a conveyor belt",
+    "subjects": [
+      "excavator",
+      "mine-2"
+    ]
+  },
+  {
+    "title": "File:Mine I, Neyveli NLCIL.jpg",
+    "file": "mine-1.webp",
+    "name": "Conveyor in Mine I",
+    "alt": "A belt conveyor running through dark lignite towards excavators on the upper benches",
+    "subjects": [
+      "conveyor",
+      "mine-1"
+    ]
+  },
+  {
+    "title": "File:Mine IA, Neyveli NLCIL.jpg",
+    "file": "mine-1a.webp",
+    "name": "Benches of Mine IA",
+    "alt": "Stepped earth benches curving above the dark lignite at the bottom of the mine",
+    "subjects": [
+      "mine-1a"
+    ]
+  },
+  {
+    "title": "File:TPS II Expansion, Neyveli NLCIL.png",
+    "file": "tps-2e.webp",
+    "name": "Thermal Power Station II Expansion at dusk",
+    "alt": "A lit power station building with a cooling tower behind it at dusk",
+    "subjects": [
+      "tps-2e"
+    ]
+  },
+  {
+    "title": "File:Neyveli 4.jpg",
+    "file": "neyveli-4.webp",
+    "name": "Cooling tower from below",
+    "alt": "A concrete cooling tower with an access ladder, seen from its foot",
+    "subjects": [],
+    "position": "50% 20%"
+  },
+  {
+    "title": "File:Neyveli.jpg",
+    "file": "boiler.webp",
+    "name": "Cooling towers beyond the fields",
+    "alt": "A row of concrete cooling towers behind trees and a green field",
+    "subjects": [
+      "power"
+    ],
+    "wide": true,
+    "position": "50% 70%"
+  },
+  {
+    "title": "File:TPS I, Neyveli NLCIL.jpg",
+    "file": "tps-1.webp",
+    "name": "Thermal Power Station I",
+    "alt": "A power station with four chimneys, an inclined conveyor gallery and a water tower",
+    "subjects": [],
+    "wide": true
+  },
+  {
+    "title": "File:TPS I Expansion, Neyveli NLCIL.jpg",
+    "file": "tps-1e.webp",
+    "name": "Thermal Power Station I Expansion",
+    "alt": "Two cooling towers and a boiler house behind a garden",
+    "subjects": [
+      "tps-1e"
+    ]
+  },
+  {
+    "title": "File:TPS II, Neyveli NLCIL.jpg",
+    "file": "tps-2.webp",
+    "name": "Thermal Power Station II",
+    "alt": "Several large cooling towers with red and white chimneys behind them",
+    "subjects": [
+      "tps-2"
+    ]
+  },
+  {
+    "title": "File:Neyveli 1.jpg",
+    "file": "neyveli-1.webp",
+    "name": "Power station across the water",
+    "alt": "A chimney and two cooling towers on the far side of a lake under grey cloud",
+    "subjects": []
+  },
+  {
+    "title": "File:Neyveli thermal power station.jpg",
+    "file": "thermal-station.webp",
+    "name": "Neyveli thermal power station",
+    "alt": "Two groups of cooling towers and a row of chimneys on the horizon",
+    "subjects": []
+  }
+]

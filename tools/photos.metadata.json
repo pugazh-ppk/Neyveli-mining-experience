@@ -1,0 +1,126 @@
+{
+  "retrieved": "2026-12-27",
+  "source": "Wikimedia Commons API, prop=imageinfo",
+  "files": {
+    "File:Neyveli mines.jpg": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Neyveli_mines.jpg",
+      "width": 4160,
+      "height": 1968,
+      "author": "Shanmathi Moorthi",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page": "https://commons.wikimedia.org/wiki/File:Neyveli_mines.jpg",
+      "description": "Lignite coal"
+    },
+    "File:Mine I, Neyveli NLCIL.jpg": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Mine_I%2C_Neyveli_NLCIL.jpg",
+      "width": 352,
+      "height": 242,
+      "author": "NLC India Ltd.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mine_I,_Neyveli_NLCIL.jpg",
+      "description": "Mine I, Neyveli, Tamil Nadu"
+    },
+    "File:Mine IA, Neyveli NLCIL.jpg": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Mine_IA%2C_Neyveli_NLCIL.jpg",
+      "width": 350,
+      "height": 223,
+      "author": "NLC India Ltd.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mine_IA,_Neyveli_NLCIL.jpg",
+      "description": "Mine IA, Neyveli, Tamil Nadu"
+    },
+    "File:Mine II, Neyveli NLCIL.jpg": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Mine_II%2C_Neyveli_NLCIL.jpg",
+      "width": 350,
+      "height": 223,
+      "author": "NLC India Ltd.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Mine_II,_Neyveli_NLCIL.jpg",
+      "description": "Mine II, Neyveli, Tamil Nadu"
+    },
+    "File:Neyveli 1.jpg": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Neyveli_1.jpg",
+      "width": 800,
+      "height": 600,
+      "author": "Justinvijesh",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Neyveli_1.jpg",
+      "description": "This media file was uploaded as a part of the TamilWiki Media Contest."
+    },
+    "File:Neyveli 4.jpg": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Neyveli_4.jpg",
+      "width": 1542,
+      "height": 2048,
+      "author": "Justinvijesh",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Neyveli_4.jpg",
+      "description": "This media file was uploaded as a part of the TamilWiki Media Contest."
+    },
+    "File:Neyveli.jpg": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Neyveli.jpg",
+      "width": 3183,
+      "height": 2062,
+      "author": "Seratobikiba",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Neyveli.jpg",
+      "description": "Neyveli lignite corporation boiler"
+    },
+    "File:Neyveli thermal power station.jpg": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Neyveli_thermal_power_station.jpg",
+      "width": 800,
+      "height": 600,
+      "author": "Justinvijesh",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Neyveli_thermal_power_station.jpg",
+      "description": "This media file was uploaded as a part of the TamilWiki Media Contest."
+    },
+    "File:TPS I, Neyveli NLCIL.jpg": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/TPS_I%2C_Neyveli_NLCIL.jpg",
+      "width": 1176,
+      "height": 768,
+      "author": "NLC India Ltd.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:TPS_I,_Neyveli_NLCIL.jpg",
+      "description": "Thermal Power Station-I (600 MW), Neyveli, Tamil Nadu"
+    },
+    "File:TPS II, Neyveli NLCIL.jpg": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/TPS_II%2C_Neyveli_NLCIL.jpg",
+      "width": 640,
+      "height": 480,
+      "author": "NLC India Ltd.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:TPS_II,_Neyveli_NLCIL.jpg",
+      "description": "Thermal Power Station-II (7 x 210 MW), Neyveli, Tamil Nadu"
+    },
+    "File:TPS I Expansion, Neyveli NLCIL.jpg": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/TPS_I_Expansion%2C_Neyveli_NLCIL.jpg",
+      "width": 374,
+      "height": 240,
+      "author": "NLC India Ltd.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:TPS_I_Expansion,_Neyveli_NLCIL.jpg",
+      "description": "Thermal Power Station-I (2 x 210 MW), Neyveli, Tamil Nadu"
+    },
+    "File:TPS II Expansion, Neyveli NLCIL.png": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/TPS_II_Expansion%2C_Neyveli_NLCIL.png",
+      "width": 612,
+      "height": 343,
+      "author": "NLC India Ltd.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:TPS_II_Expansion,_Neyveli_NLCIL.png",
+      "description": "Thermal Power Station-II Expansion (2 x 250 MW), Neyveli, Tamil Nadu"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "note": "Published figures, not live readings. Each one links to its source.",
+  "headline": [
+    { "id": "lignite", "label": "Lignite mined in 2024-25", "value": 24.06, "unit": "million tonnes", "source": "coal-ar-2026" },
+    { "id": "reclaimed", "label": "Mined land physically reclaimed", "value": 3236, "unit": "hectares", "source": "pib-2026" },
+    { "id": "saplings", "label": "Saplings planted in mine areas", "value": 3.395, "unit": "million", "source": "pib-2026" },
+    { "id": "group", "label": "Group power capacity, March 2025", "value": 6731, "unit": "MW", "source": "directors-2025" }
+  ],
+  "production": {
+    "title": "NLC India lignite production", "unit": "million tonnes",
+    "note": "Later ministry reports revise some years by up to 0.7 million tonnes.",
+    "series": [
+      { "year": "2019-20", "value": 24.86 }, { "year": "2020-21", "value": 19.26 }, { "year": "2021-22", "value": 25.11 },
+      { "year": "2022-23", "value": 23.53 }, { "year": "2023-24", "value": 23.68 }, { "year": "2024-25", "value": 24.06 }
+    ],
+    "sources": ["coal-ar-2024", "coal-ar-2025", "coal-ar-2026"]
+  },
+  "reclamation": {
+    "title": "Mined land and what has been restored", "unit": "hectares", "asOf": "28 February 2026",
+    "series": [
+      { "label": "Mined out", "value": 6571 }, { "label": "Physically reclaimed", "value": 3236 }, { "label": "Biologically reclaimed", "value": 2866 }
+    ],
+    "sources": ["pib-2026"]
+  },
+  "water": [
+    { "label": "Water harvesting structures", "value": "88", "detail": "covering 191 hectares", "source": "psuconnect" },
+    { "label": "Groundwater pumped each year", "value": "About 110 million m³", "detail": "reported in 2007", "source": "nlc-2007" }
+  ],
+  "demo": {
+    "label": "Demo data",
+    "note": "Simulated to show how a shift dashboard could look. These are not NLC readings.",
+    "shiftHours": 8, "targetTph": 4200,
+    "hours": [
+      { "hour": "06:00", "digging": 3650, "belt": 3480 }, { "hour": "07:00", "digging": 4120, "belt": 4010 },
+      { "hour": "08:00", "digging": 4480, "belt": 4390 }, { "hour": "09:00", "digging": 4560, "belt": 4500 },
+      { "hour": "10:00", "digging": 2210, "belt": 2470 }, { "hour": "11:00", "digging": 4040, "belt": 3860 },
+      { "hour": "12:00", "digging": 4390, "belt": 4310 }, { "hour": "13:00", "digging": 4270, "belt": 4240 }
+    ]
+  }
+}
